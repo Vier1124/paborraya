@@ -1,0 +1,24 @@
+Comando,¿Para qué sirve?
+git init,Crea un repositorio nuevo en tu carpeta local.
+git clone [URL],Descarga un proyecto que ya existe en GitHub a tu PC.
+git remote add origin [URL],Conecta tu carpeta local con tu repositorio en GitHub.
+
+Comando,¿Para qué sirve?
+git add .,Prepara todos los archivos modificados (los pone en el Staging Area).
+"git commit -m ""mensaje""","Toma la ""foto"" y guarda los cambios permanentemente en el historial local."
+git push,Sube tus fotos (commits) locales a GitHub.
+git pull,Descarga y mezcla los cambios nuevos que haya en GitHub a tu PC.
+
+Comando,¿Para qué sirve?
+git branch,Te muestra en qué rama estás y cuáles existen.
+git branch -m [nuevo-nombre],Cambia el nombre de la rama en la que estás actualmente.
+git branch -m [viejo] [nuevo],Cambia el nombre de una rama específica sin necesidad de estar dentro de ella.
+git branch -m nombre-viejo nombre-nuevo mofidica el nombre
+git branch -d [nombre],Borra una rama localmente (solo si ya fusionaste sus cambios).
+git branch -D [nombre],Borra una rama a la fuerza (aunque no hayas fusionado los cambios).
+git push origin --delete [nombre],Borra la rama en GitHub (repositorio remoto).
+git checkout -b [nombre],Crea una rama nueva y te mete en ella de inmediato.
+git checkout [nombre],Salta de una rama a otra.
+git merge [nombre],Fusiona los cambios de una rama dentro de la rama donde estás parado.
+
+git status: Te dice qué archivos has modificado y cuáles están listos para el commit. Es el comando que más vas a usar para no perderte.
